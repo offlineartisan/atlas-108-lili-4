@@ -1,10 +1,16 @@
 # atlas-108-lili-4
 
-Four-petal garden drone synth modulated by a Lorenz-attractor 'BEE' with a Blender-rendered glowing PCB UI
+**Four petals** · Animate four pulse oscillators with a Lorenz system.
+
+![Atlas 108 Four petals CLAP editor with Chaos, Spread, Swirl and Nectar controls](docs/screenshot.png)
+
+[More in Wavetables and textures](https://github.com/offlineartisan/gedk-atlas#wavetables-and-textures) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [kristianfreeman/lili-4](https://github.com/kristianfreeman/lili-4) (BSD-3-Clause) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Four-petal garden drone synth modulated by a Lorenz-attractor 'BEE' with a Blender-rendered glowing PCB UI
 
 ## Download (Linux & macOS CLAP)
 
